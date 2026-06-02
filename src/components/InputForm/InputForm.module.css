@@ -1,0 +1,106 @@
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+
+  padding: 12px;
+
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 10px;
+}
+
+.title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+/* FIELD */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* LABEL */
+.field label {
+  font-size: 10px;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+}
+
+/* INPUT */
+.field input {
+  padding: 8px 10px;
+
+  border-radius: 8px;
+
+  border: 1px solid var(--border-color);
+
+  background: var(--bg-secondary);
+
+  color: var(--text-primary);
+
+  font-size: 12px;
+
+  outline: none;
+
+  transition: 0.2s ease;
+
+  width: 100%;
+
+  /* IMPORTANT: KEEP ARROWS VISIBLE */
+  appearance: auto;
+  -moz-appearance: number-input;
+}
+
+/* FOCUS EFFECT */
+.field input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 12px rgba(34, 211, 238, 0.4);
+}
+
+/* LIVE MODE BADGE */
+.liveBadge {
+  margin-top: 8px;
+
+  font-size: 10px;
+
+  text-align: center;
+
+  padding: 6px;
+
+  border-radius: 8px;
+
+  color: var(--accent);
+
+  border: 1px solid var(--accent);
+
+  background: rgba(34, 211, 238, 0.08);
+
+  animation: pulse 1.5s infinite ease-in-out;
+}
+
+@keyframes pulse {
+  0% { opacity: 0.5; }
+  50% { opacity: 1; }
+  100% { opacity: 0.5; }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

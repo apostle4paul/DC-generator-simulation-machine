@@ -1,0 +1,25 @@
+body.dark {
+  --bg-main: #0b0f19;
+  --bg-card: #111827;
+  --bg-secondary: #0f172a;
+
+  --text-primary: #e5e7eb;
+  --text-secondary: #94a3b8;
+
+  --border-color: #1f2937;
+
+  --accent: #22d3ee;
+}
+
+body.light {
+  --bg-main: #f8fafc;
+  --bg-card: #ffffff;
+  --bg-secondary: #e2e8f0;
+
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+
+  --border-color: #cbd5e1;
+
+  --accent: #0ea5e9;
+}
